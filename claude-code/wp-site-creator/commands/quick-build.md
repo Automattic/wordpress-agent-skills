@@ -35,8 +35,8 @@ Before anything else, confirm that WordPress Studio is installed, the CLI is act
 
    "It looks like either WordPress Studio is not installed, or the CLI is not turned on.
 
-   - **To install WordPress Studio:** <https://developer.wordpress.com/studio/>
-   - **To enable the CLI:** <https://developer.wordpress.com/docs/developer-tools/studio/cli/>
+   - **To install WordPress Studio:** <https://wordpress.studio/>
+   - **To enable the CLI:** <https://wordpress.studio/docs/cli/>
 
    Once Studio is installed and the CLI is enabled, run `/quick-build` again."
 

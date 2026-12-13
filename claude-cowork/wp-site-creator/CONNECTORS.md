@@ -19,7 +19,7 @@ This plugin requires the WordPress Studio MCP server to deploy generated themes 
 
 ### Setup
 
-1. Install [WordPress Studio](https://developer.wordpress.com/studio/)
+1. Install [WordPress Studio](https://wordpress.studio/)
 2. Enable the CLI in Studio settings
 3. The MCP server is registered automatically when Studio is installed — no additional configuration needed
 
