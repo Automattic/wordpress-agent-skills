@@ -29,7 +29,7 @@ node ${CLAUDE_PLUGIN_ROOT}/scripts/block-fixer/cli.js <theme-dir>
 
 ### Setup
 
-1. Install [WordPress Studio](https://developer.wordpress.com/studio/)
+1. Install [WordPress Studio](https://wordpress.studio/)
 2. Enable the CLI in Studio settings (the `studio` command must be available in your shell)
 
 ## Self-Contained Capabilities

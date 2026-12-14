@@ -1,6 +1,6 @@
 # WordPress Studio MCP Server
 
-This project connects [WordPress Studio](https://developer.wordpress.com/studio/) with AI tools via the **Model Context Protocol (MCP)**.
+This project connects [WordPress Studio](https://wordpress.studio/) with AI tools via the **Model Context Protocol (MCP)**.
 
 It enables AI assistants (such as **Claude Desktop**) to manage local WordPress sites with natural language:
 
@@ -34,7 +34,7 @@ To use this MCP server, you need the **WordPress Studio CLI** available on your 
 
 > Note: This pre-setup will be unnecessary once Studio CLI becomes a standalone npm package.
 
-1. Download and install **Studio**: https://developer.wordpress.com/studio/
+1. Download and install **WordPress Studio**: https://wordpress.studio/
 2. Open **Studio**
 3. Go to **Settings** → **Preferences**
 4. Enable: **"Enable the studio command in the terminal"**

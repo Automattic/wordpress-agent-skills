@@ -8,7 +8,7 @@ As with all things AI, don't believe everything the model tells you.
 
 ### Claude Code
 
-1. Install [WordPress Studio](https://developer.wordpress.com/studio/) and [enable the CLI](https://developer.wordpress.com/docs/developer-tools/studio/cli/) if you haven't already.
+1. Install [WordPress Studio](https://wordpress.studio/) and [enable the CLI](https://wordpress.studio/docs/cli/) if you haven't already.
 2. Install the Claude Code plugin using **one** of the options below:
 
    **Option A — via HTTPS**:
@@ -33,7 +33,7 @@ As with all things AI, don't believe everything the model tells you.
 
 ### Claude Cowork
 
-1. Install [WordPress Studio](https://developer.wordpress.com/studio/) and enable the CLI and add the MCP server to your Claude Desktop (see [`studio-mcp/README.md`](studio-mcp/README.md#pre-setup) for details)
+1. Install [WordPress Studio](https://wordpress.studio/) and enable the CLI and add the MCP server to your Claude Desktop (see [`studio-mcp/README.md`](studio-mcp/README.md#pre-setup) for details)
 2. Install the Cowork plugin:
     1. Open the plugins menu in Cowork at bottom of the left sidebar
 
@@ -79,4 +79,4 @@ This is early-stage experimentation. The plugins are not polished and the genera
 - **Why only Claude tools?**
     The Claude Code plugin is just the start. Once the basic functionality is proven out and feedback is gathered, the next step will be to port these capabilities into other AI Agents like Codex, OpenCode, etc.
 - **Why the Model Context Protocol (MCP) link to Studio?**
-    The MCP link to [Studio](https://developer.wordpress.com/studio/) provides a quick and easy way of taking an AI created WordPress theme or site and deploying it to a local environment for viewing. Studio also provides a way to [share your site with others](https://developer.wordpress.com/docs/developer-tools/studio/preview-sites/), and to [sync it to WordPress.com or Pressable](https://developer.wordpress.com/docs/developer-tools/studio/sync/). To make setup easier we will be looking at other approaches that do not require the MCP server in the near future.
+    The MCP link to [WordPress Studio](https://wordpress.studio/) provides a quick and easy way of taking an AI created WordPress theme or site and deploying it to a local environment for viewing. Studio also provides a way to [share your site with others](https://wordpress.studio/docs/preview-sites/), and to [sync it to WordPress.com or Pressable](https://wordpress.studio/docs/sync/). To make setup easier we will be looking at other approaches that do not require the MCP server in the near future.

@@ -4,7 +4,7 @@ A Claude Code plugin that creates WordPress block themes from simple description
 
 ## Requirements
 
-- [WordPress Studio](https://developer.wordpress.com/studio/) installed with CLI enabled (`studio` command available in your shell)
+- [WordPress Studio](https://wordpress.studio/) installed with CLI enabled (`studio` command available in your shell)
 
 ## Installation
 
